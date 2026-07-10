@@ -34,7 +34,7 @@ async function getData(segment) {
 
     if (!response.ok) {
       console.log(`Помилка сервера! Статус: ${response.status}`);
-      return ;`Помилка сервера! Статус: ${response.status}`
+      return `Помилка сервера! Статус: ${response.status}`;
     }  
 
     const users = await response.json();
